@@ -1,0 +1,11 @@
+.destaque {
+  color: #1d4ed8;
+  font-weight: bold;
+}
+
+.btn-principal {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
