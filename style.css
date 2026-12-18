@@ -1,11 +1,208 @@
-.destaque {
-  color: #1d4ed8;
-  font-weight: bold;
+/* Paleta inspirada no roxo e no fundo escuro do site oficial. */
+/* A paleta atual é mais confortável aos olhos, porém tem menos impacto */
+/*:root {
+  --roxo: #7440c8;
+  --roxo-claro: #a77bea;
+  --fundo: #101014;
+  --superficie: #1b1a21;
+  --texto: #f3f0f8;
+  --texto-suave: #c2bdcc;
+  --borda: #393442;
+}
+*/
+/* Paleta alternativa de tema claro, com fundo suave e detalhes roxos.*/
+:root {
+  --roxo: #673ab7;
+  --roxo-claro: #542b9c;
+  --fundo: #f7f5fb;
+  --superficie: #ffffff;
+  --texto: #241d2e;
+  --texto-suave: #5f5868;
+  --borda: #e2dbea;
 }
 
-.btn-principal {
+
+/* Estilos gerais */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px max(24px, calc((100% - 1080px) / 2));
+  background: #17151c;
+  border-bottom: 1px solid var(--borda);
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.marca img {
+  display: block;
+  object-fit: contain;
+}
+
+.navegacao {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.navegacao a {
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: var(--texto-suave);
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.navegacao a:hover {
+  background: var(--superficie);
+  color: var(--texto);
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  width: min(100% - 40px, 1080px);
+  margin: 48px auto 64px;
+}
+
+.secao {
+  scroll-margin-top: 24px;
+}
+
+.cartao {
+  padding: 28px;
+  border: 1px solid var(--borda);
+  border-radius: 16px;
+  background: var(--superficie);
+}
+
+#sobre {
+  grid-column: 1 / -1;
+}
+
+h2 {
+  margin: 0 0 16px;
+  color: var(--roxo-claro);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.2;
+}
+
+p {
+  margin: 0 0 16px;
+  color: var(--texto-suave);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+ul {
+  margin: 0;
+  padding-left: 22px;
+  color: var(--texto-suave);
+}
+
+li + li {
+  margin-top: 8px;
+}
+
+.formulario p {
+  margin-bottom: 16px;
+  color: var(--texto);
+}
+
+.formulario input {
+  max-width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  background: var(--fundo);
+  color: var(--texto);
+  font: inherit;
+}
+
+.botao {
+  margin: 4px 8px 0 0;
   padding: 10px 16px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 700;
+  cursor: default;
+}
+
+.botao-principal {
+  background: var(--roxo);
+  color: white;
+}
+
+.botao-secundario {
+  border-color: var(--borda);
+  background: transparent;
+  color: var(--texto-suave);
+}
+
+footer {
+  padding: 24px 20px;
+  border-top: 1px solid var(--borda);
+  background: #17151c;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
+
+/* Em telas pequenas, empilha o conteúdo e centraliza o cabeçalho. */
+@media (max-width: 700px) {
+  .cabecalho {
+    flex-direction: column;
+    padding: 16px 20px;
+  }
+
+  .navegacao {
+    justify-content: center;
+  }
+
+  main {
+    grid-template-columns: 1fr;
+    width: min(100% - 32px, 540px);
+    margin: 28px auto 40px;
+    gap: 16px;
+  }
+
+  #sobre {
+    grid-column: auto;
+  }
+
+  .cartao {
+    padding: 22px;
+  }
 }

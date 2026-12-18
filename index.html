@@ -3,40 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="style.css">
   <title>Octobit Jr</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      line-height: 1.6;
-      color: #222;
-    }
-    header, footer {
-      background: #340088;
-      color: #fff;
-      padding: 16px 24px;
-    }
-    nav a {
-      font-family: monospace;
-      color: #ffffff;
-      margin-right: 20px;
-      text-decoration: none;
-    }
-    main {
-      max-width: 1000px;
-      margin:15px auto;
-      padding: 0 20px;
-    }
-  </style>
 </head>
 <body>
-  <header>
-    
-    <h1><img src="ImagensOcto/octonome.png" width="113" height="54">
-        <img src="ImagensOcto/octobit_logo-removebg-preview.png" width="54" height="54">
-    </h1>
-    <nav>
+  <header class="cabecalho">
+    <div class="marca" aria-label="Octobit Jr.">
+      <img src="ImagensOcto/octonome.png" alt="Octobit Jr." width="113" height="54">
+      <img src="ImagensOcto/octobit_logo-removebg-preview.png" alt="" width="54" height="54">
+    </div>
+    <nav class="navegacao" aria-label="Navegação principal">
       <a href="#sobre">Sobre</a>
       <a href="#projetos">Projetos</a>
       <a href="#fale">Fale Conosco</a>
@@ -44,14 +20,13 @@
   </header>
 
   <main>
-    <section id="sobre">
+    <section class="secao cartao" id="sobre">
       <h2>Sobre</h2>
       <p> A Octobit Jr é uma empresa júnior, do curso de Ciência da Computação da USP Ribeirão Preto, é desde 2025 membro do NUSC (Núcleo São Carlos de Empresas Juniores).</p>
       <p> Criada em 2023, a OctoBit Jr surge para criar saídas em software para negócios de todos os tipos, criando uma imersão entre o ambiente universitário com o empresarial, unindo o conhecimento técnico ao mercado para o desenvolvimento
         de soluções para a sua empresa, preparando seus participantes para o mercado de tecnologia, e acima de tudo, construindo um futuro prático e eficiente para seu negócio.  </p>
     </section>
-<!--  -->
-    <section id="projetos">
+    <section class="secao cartao" id="projetos">
       <h2>Projetos</h2>
       <ul>
         <li>Projeto 1 — descrição curta</li>
@@ -59,37 +34,31 @@
       </ul>
     </section>
 
-    <section id="fale">
+    <section class="secao cartao" id="fale">
       <h2>Fale Conosco</h2>
-      <form action="http://formmail.kinghost.net/formmail.cgi" method="POST"> 
-         <input type="hidden" name="recipient" value="testeiseuemail@gmail.com"> 
-         <input type="hidden" name="redirect" value="http://seudominio"> 
-         <input type="hidden" name="subject" value="teste de assunto"> 
-         <input type="hidden" name="email" value="email@doseudominio">   
- 
-      <p> 
-        Nome:<br /> 
-        <input type="text" size="30" name="nome"> 
-    </p>   
-    
+      <form class="formulario">
+        <p>
+          Nome:<br>
+          <input type="text" size="30" name="nome">
+        </p>
       <p>
-        E-mail:<br /> 
-        <input type="text" size="30" name="replyto"> 
-      </p>   
-      <p> 
-        Comentários:<br /> 
-        <input type="text" size="35" name="Comentarios"> 
-      </p>   
-    
-      <p> 
-        <input type="submit" name="BTEnvia" value="Enviar"> 
-        <input type="reset" name="BTApaga" value="Apagar"> </p> 
+          E-mail:<br>
+          <input type="text" size="30" name="replyto">
+        </p>
+        <p>
+          Comentários:<br>
+          <input type="text" size="35" name="Comentarios">
+        </p>
+        <p>
+          <button class="botao botao-principal" type="button">Enviar</button>
+          <button class="botao botao-secundario" type="button">Apagar</button>
+        </p>
       </form>
-        </section>
-    </main>
+    </section>
+  </main>
 
-    <footer>
-        <p>&copy; 2026 OCTOBIT JR</p>
-    </footer>
+  <footer>
+    <p>&copy; 2026 OCTOBIT JR</p>
+  </footer>
 </body>
 </html>
